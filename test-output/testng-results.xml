@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="1" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-26T22:42:44 IST" name="Suite" finished-at="2026-03-26T22:43:08 IST" duration-ms="24054">
+    <groups>
+      <group name="Master">
+        <method signature="TC001_ValidLogin.valid_login_test()[pri:0, instance:saucV456.TC001_ValidLogin@1a69561c]" name="valid_login_test" class="saucV456.TC001_ValidLogin"/>
+      </group> <!-- Master -->
+      <group name="Regression">
+        <method signature="TC001_ValidLogin.valid_login_test()[pri:0, instance:saucV456.TC001_ValidLogin@1a69561c]" name="valid_login_test" class="saucV456.TC001_ValidLogin"/>
+        <method signature="TC002_Invalidlogin.invalid_login_test()[pri:0, instance:saucV456.TC002_Invalidlogin@182f1e9a]" name="invalid_login_test" class="saucV456.TC002_Invalidlogin"/>
+      </group> <!-- Regression -->
+    </groups>
+    <test started-at="2026-03-26T22:42:44 IST" name="Test" finished-at="2026-03-26T22:43:08 IST" duration-ms="24054">
+      <class name="saucV456.TC001_ValidLogin">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:saucV456.TC001_ValidLogin@1a69561c]" started-at="2026-03-26T22:42:44 IST" name="setup" finished-at="2026-03-26T22:42:53 IST" duration-ms="8487" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="valid_login_test()[pri:0, instance:saucV456.TC001_ValidLogin@1a69561c]" started-at="2026-03-26T22:42:53 IST" name="valid_login_test" finished-at="2026-03-26T22:42:54 IST" duration-ms="995" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- valid_login_test -->
+      </class> <!-- saucV456.TC001_ValidLogin -->
+      <class name="saucV456.TC002_Invalidlogin">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:saucV456.TC002_Invalidlogin@182f1e9a]" started-at="2026-03-26T22:42:54 IST" name="setup" finished-at="2026-03-26T22:43:07 IST" duration-ms="13366" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="invalid_login_test()[pri:0, instance:saucV456.TC002_Invalidlogin@182f1e9a]" started-at="2026-03-26T22:43:07 IST" name="invalid_login_test" finished-at="2026-03-26T22:43:08 IST" duration-ms="859" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at org.testng.Assert.assertTrue(Assert.java:67)
+at saucV456.TC002_Invalidlogin.invalid_login_test(TC002_Invalidlogin.java:21)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalid_login_test -->
+      </class> <!-- saucV456.TC002_Invalidlogin -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
