@@ -31,10 +31,17 @@ public class ExtentListner implements ITestListener {
     public void onTestFailure(ITestResult result) {
 
         test.log(Status.FAIL, result.getThrowable());
-
-        String screenshot =
-		        BaseClass.captureScreenshot(result.getMethod().getMethodName());
-		test.addScreenCaptureFromPath(screenshot);
+   
+		try {
+		String	screenshot = BaseClass.captureScreenshot(result.getMethod().getMethodName());
+			if(screenshot != null) {
+				test.addScreenCaptureFromPath(screenshot);
+			}
+		} catch (IOException e) {
+			e.printStackTrace();
+		
+		test.log(Status.WARNING,"Failed to capture screenshot:"+ e.getMessage());    
+    }
     }
     
     @Override

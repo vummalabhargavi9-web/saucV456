@@ -1,4 +1,4 @@
-/*package saucV456;
+package saucV456;
 
 import org.openqa.selenium.By;
 import org.testng.Assert;
@@ -21,6 +21,6 @@ public class TC002_Invalidlogin extends BaseClass{
         Assert.assertTrue(false); // Force fail
     }
 }
-*/
+
 
 

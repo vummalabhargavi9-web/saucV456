@@ -93,7 +93,20 @@ public class BaseClass {
     }
 
    public static String captureScreenshot(String testName) throws IOException {
-        TakesScreenshot ts = (TakesScreenshot) driver;
+       String screenshotpath="screenshot/"+ testName + " "+System.currentTimeMillis()+".png";
+	   
+       try {
+    	   File src = ((TakesScreenshot) driver).getScreenshotAs(OutputType.FILE);
+    	   FileUtils.copyFile(src, new File(screenshotpath));
+    	   return screenshotpath;
+       } catch(IOException e) {
+    	   System.out.println(e.getMessage());
+    	   return null;
+       }
+   }
+       
+       
+	 /*  TakesScreenshot ts = (TakesScreenshot) driver;
         File src = ts.getScreenshotAs(OutputType.FILE);
         String path = "screenshots/" + testName + ".png";
         FileUtils.copyFile(src, new File(path));
@@ -119,4 +132,3 @@ public class BaseClass {
     */
 }
 
-}
